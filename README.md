@@ -171,6 +171,7 @@ Agent identity is how an AI agent proves who it is, whose authority it acts on, 
 - [Know Your Agent: Agent Identity Infrastructure](https://reports.tiger-research.com/p/2026-know-your-agent-eng) - Tiger Research report comparing competing approaches to agent identity.
 - [Let's fix OAuth in MCP](https://aaronparecki.com/2025/04/03/15/oauth-for-model-context-protocol) - Aaron Parecki on separating MCP servers from authorization servers.
 - [OWASP Non-Human Identities Top 10](https://owasp.org/www-project-non-human-identities-top-10/) - The top risks for service accounts, tokens and other machine credentials.
+- [SPIFFE for AI Agents: End-to-End Identity Demo](https://webofmike.com/spiffe-identity-for-ai-agents/) - Demo where an agent, gateway and model upstream all authenticate with SPIFFE SVIDs, no cert files.
 - [Web Bot Auth introduction](https://blog.cloudflare.com/web-bot-auth/) - Cloudflare post on signing agent requests with HTTP message signatures.
 
 <!-- awesome:footer -->
