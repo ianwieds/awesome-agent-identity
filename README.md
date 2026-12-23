@@ -161,6 +161,7 @@ Agent identity is how an AI agent proves who it is, whose authority it acts on, 
 - [psst](https://github.com/Michaelliv/psst) - Secrets manager that lets agents use secrets without reading their values.
 - [Sallyport](https://github.com/OlegSotnikov/sallyport) - Mac vault that runs authenticated API and SSH actions for agents over MCP.
 - [Sigcli](https://github.com/sigcli/sigcli) - CLI and proxy that signs in through browser SSO and injects credentials for agents.
+- [trstctl](https://github.com/ctlplne/trstctl) - Issues short-lived agent certificates and records who requested each one.
 - [Varlock](https://github.com/dmno-dev/varlock) - Schema-driven .env tool that keeps secret values out of agent context.
 
 ## Reading
